@@ -1,0 +1,104 @@
+{
+    "dashboard": {
+        "title": "Dashboard",
+        "addAppointment": "Add Appointment",
+        "clientName": "Client Name",
+        "service": "Service",
+        "staff": "Staff",
+        "date": "Date",
+        "time": "Time",
+        "loadingError": "Failed to load appointments",
+        "downloadPdf": "Download PDF",
+        "edit": "Edit",
+        "notes": "Notes",
+        "delete": "Delete",
+        "cancel": "Cancel",
+        "deleteAppointmentConfirm": "Are You Sure You Want To Delete The Appointment ID",
+        "dateTime": "Date - Time",
+        "price": "Price",
+        "searchPlaceholder": "Enter Searsh Keyword",
+        "search": "Search",
+        "selectDate": "Select Date",
+        "paidStatus": "Paid Status",
+        "selectStatus": "Select Status",
+        "clear": "Clear",
+        "selectStaff": "Select Staff",
+        "Actions": "Actions"
+    },
+    "addAppointment": {
+        "title": "Add New Appointment",
+        "clientName": "Client Name",
+        "selectDate": "Select Date",
+        "selectTime": "Select Time",
+        "selectService": "Choose Service",
+        "notes": "Notes",
+        "save": "Save Appointment",
+        "error": "Failed to save appointment",
+        "servicesLoadingError": "Failed to load services",
+        "unpaid": "Unpaid",
+        "paid": "Paid"
+    },
+    "login": {
+        "title": "Login",
+        "email": "Email",
+        "password": "Password",
+        "login": "Login",
+        "error": "Login failed"
+    },
+    "services": {
+        "title": "Services",
+        "name": "Service Name",
+        "price": "Price",
+        "duration": "Duration in Minutes",
+        "actions": "Actions",
+        "delete": "Delete",
+        "description": "Description",
+        "submit": "submit",
+        "addService": "Add Service",
+        "deleteServiceConfirm": "This will Delete All Appointments With This Service! Are You Sure you Want To Delete This Service?",
+        "cancel": "Cancel",
+        "restore": "restore",
+        "editService": "edit Service"
+    },
+    "staff": {
+        "title": "Staff Members",
+        "name": "Name",
+        "email": "Email",
+        "actions": "Actions",
+        "delete": "Delete",
+        "edit": "Edit",
+        "restore": "Restore",
+        "confirmDelete": "Are You Sure You Want To Delete This Staff?",
+        "addUser": "Add User"
+    },
+    "admin": {
+        "title": "Admin Panel",
+        "appointments": "View Appointments",
+        "services": "Manage Services",
+        "staff": "Manage Staff",
+        "downloadPdf": "Download PDF"
+    },
+    "editAppointment": {
+        "title": "Edit Appointment",
+        "clientName": "Client Name",
+        "selectDate": "Select Date",
+        "selectTime": "Select Time",
+        "selectService": "Choose Service",
+        "notes": "Notes",
+        "save": "Save Changes",
+        "error": "Failed to update appointment"
+    },
+    "sidebar": {
+        "title": "Hello world!",
+        "dashboard": "dashboard",
+        "addAppointment": "addAppointment",
+        "services": "services",
+        "staff": "Staff",
+        "admin": "Admin"
+    },
+    "validation": {
+        "name": "Name is required",
+        "price": "Price is required",
+        "duration": "Duration is required"
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "dashboard": {
+        "title": "لوحة التحكم",
+        "addAppointment": "إضافة موعد",
+        "clientName": "الزبونة",
+        "service": "الخدمة",
+        "staff": "الموظف",
+        "date": "التاريخ",
+        "time": "الوقت",
+        "loadingError": "فشل تحميل المواعيد",
+        "downloadPdf": "PDF طباعة",
+        "edit": "تعديل",
+        "notes": "ملاحظات",
+        "delete": "حذف",
+        "cancel": "إلغاء",
+        "deleteAppointmentConfirm": "هل أنت متأكد من رغبتك في حذف الموعد رقم ",
+        "dateTime": "التاريخ - الوقت",
+        "price": "السعر",
+        "searchPlaceholder": "ادخل البحث",
+        "search": "بحث",
+        "selectDate": "اختيار التاريخ",
+        "paidStatus": "حالة الدفع",
+        "selectStatus": "اختر الحالة",
+        "clear": "مسح",
+        "selectStaff": "اختر الموظف",
+        "Actions": "Actions"
+    },
+    "addAppointment": {
+        "title": "إضافة موعد جديد",
+        "clientName": "اسم الزبونة",
+        "selectDate": "اختيار التاريخ",
+        "selectTime": "اختيار الوقت",
+        "selectService": "اختر الخدمة",
+        "notes": "ملاحظات",
+        "save": "حفظ الموعد",
+        "error": "فشل حفظ الموعد",
+        "servicesLoadingError": "فشل تحميل الخدمات",
+        "unpaid": "غير مدفوع",
+        "paid": "مدفوع"
+    },
+    "login": {
+        "title": "تسجيل الدخول",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "login": "دخول",
+        "error": "فشل تسجيل الدخول"
+    },
+    "services": {
+        "title": "الخدمات",
+        "name": "اسم الخدمة",
+        "price": "السعر",
+        "duration": "المدة بالدقائق",
+        "actions": "إجراءات",
+        "delete": "حذف",
+        "description": "الوصف",
+        "submit": "إرسال",
+        "addService": "أضف خدمة",
+        "deleteServiceConfirm": "سيؤدي هذا إلى حذف جميع المواعيد المرتبطة بهذه الخدمة! هل أنت متأكد أنك تريد حذف هذه الخدمة؟",
+        "cancel": "إلغاء",
+        "restore": "استعادة",
+        "editService": "تعديل خدمة"
+    },
+    "staff": {
+        "title": "الموظفون",
+        "name": "الاسم",
+        "email": "البريد الإلكتروني",
+        "actions": "إجراءات",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "restore": "استعادة",
+        "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا الموظف؟",
+        "addUser": "إضافة مستخدم"
+    },
+    "admin": {
+        "title": "لوحة تحكم المدير",
+        "appointments": "عرض المواعيد",
+        "services": "إدارة الخدمات",
+        "staff": "إدارة الموظفين",
+        "downloadPdf": "تحميل ملف PDF"
+    },
+    "editAppointment": {
+        "title": "تعديل الموعد",
+        "clientName": "اسم الزبونة",
+        "selectDate": "اختيار التاريخ",
+        "selectTime": "اختيار الوقت",
+        "selectService": "اختر الخدمة",
+        "notes": "ملاحظات",
+        "save": "حفظ التعديلات",
+        "error": "فشل تعديل الموعد"
+    },
+    "sidebar": {
+        "title": "Hello مرحبا!",
+        "dashboard": "dashboard",
+        "addAppointment": "addAppointment",
+        "services": "services",
+        "staff": "Staff",
+        "admin": "Admin"
+    },
+    "validation": {
+        "name": "الاسم مطلوب",
+        "price": "السعر مطلوب",
+        "duration": "المدة مطلوبة"
+    }
+}
