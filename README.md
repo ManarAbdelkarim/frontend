@@ -1,37 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BeautyBook - Frontend
 
-## Getting Started
+This is the frontend for the BeautyBook platform. It provides a dashboard for managing appointments, staff, and services.
 
-First, run the development server:
+## ✨ Features
 
-```bash
+-   Dashboard with pagination & search capabilities.
+-   Login system with JWT authentication.
+-   Full management of appointments, staff, and services.
+-   Multilingual support using `next-intl`.
+-   Soft delete and data restoration functionality.
+
+## 🛠️ Tech Stack
+
+-   [Next.js](https://nextjs.org/)
+-   [React](https://reactjs.org/)
+-   [Axios](https://axios-http.com/)
+-   [Redux](https://redux.js.org/)
+-   [Tailwind CSS](https://tailwindcss.com/)
+-   JWT Authentication
+-   [next-intl](https://next-intl-docs.vercel.app/) (for i18n)
+
+## 📁 Folder Structure
+pages/
+├── auth/
+├── dashboard/
+├── appointments/
+├── staff/
+└── index.tsx
+
+
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to get the project running on your local machine.
+
+### Prerequisites
+
+-   [Node.js](https://nodejs.org/) (v18 or later)
+-   [npm](https://www.npmjs.com/)
+
+### 1. Setup Environment Variables
+
+Create a new file named `.env` in the project root and add the following variable:
+
+```env```
+NEXT_PUBLIC_API_URL=http://localhost:5000/api
+
+2. Install Dependencies & Run
+Bash
+
+# Install dependencies
+npm install
+
+# Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+3. Access the Application
+Once the server is running, open your browser and navigate to:
+http://localhost:3000
+
+🐳 Running with Docker
+This guide explains how to build and run the frontend application using Docker.
+
+Prerequisites
+Docker installed on your machine.
+
+Steps to Run
+Build and Start the Container
+
+From the project root directory (where your Dockerfile and docker-compose.yml are located), run the following command:
+```bash
+docker-compose up --build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Access the Application
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open your browser and navigate to:
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Stop the Container
 
-## Learn More
+To stop the application, run the following command:
+```bash
+docker-compose down
+```
+## 🔐 Admin Login
+Use the admin credentials seeded from the backend to log in:
 
-To learn more about Next.js, take a look at the following resources:
+Email: admin@beautybook.com
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# frontend
+Password: admin123
